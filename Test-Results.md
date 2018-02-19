@@ -16,6 +16,7 @@ Finished in 8.122923 seconds.
 
 ### Integration Tests 20 Feb 2018
 
+````
 $ bundle exec rake integration
 Starting BeEF (wait a few seconds).....................
 export DISPLAY=:0; cd test/integration;ruby -W0 ts_integration.rb
@@ -28,4 +29,6 @@ Finished in 200.145012 seconds.
 100% passed
 ---------------------------------------------------------------------------------
 0.13 tests/s, 0.42 assertions/s
+````
+
 
